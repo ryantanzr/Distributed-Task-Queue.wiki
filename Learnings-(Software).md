@@ -1,5 +1,0 @@
-# Celery
-
-# Redis
-
-# Docker
