@@ -1,7 +1,7 @@
 # Celery (Worker)
 A well-known lightweight distributed task queue for queuing background tasks in the python ecosystem.
 
-* Task Queues:
+* Task Queues: A queue that lets applications perform work, called tasks, asynchronously outside of a user request. 
 
 Celery works with 3 primitives, 2 of which are used in this application:
 1. Chain: Execute tasks sequentially (e.g., Task A → Task B → Task C).
@@ -16,6 +16,9 @@ Celery works with 3 primitives, 2 of which are used in this application:
 An extension of Celery that schedules celery tasks to be sent to the task queue with the help of cron jobs.
 
 * Cron Jobs: Celery Beat allows you to schedule tasks at specific intervals (e.g., every minute, hourly, daily).
+
+## Celery Signals
+Signals allow decoupled applications to receive notifications when certain actions occur elsewhere in the application.
 
 # Redis
 One of the possible brokers usable with celery.
